@@ -10,6 +10,10 @@ Try the deployed application here:
 
 Explore interactive EDA visualizations, model performance, and passenger survival predictions through the live Streamlit application.
 
+## Intern ID
+
+**CIS1349**
+
 ## 📌 Project Overview
 
 The Titanic dataset contains passenger information such as age, gender, passenger class, fare, family members, and embarkation point.
