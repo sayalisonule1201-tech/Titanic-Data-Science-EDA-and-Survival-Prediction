@@ -24,8 +24,7 @@ st.set_page_config(
     page_icon="🚢",
     layout="wide"
 )
-
-BASE_DIR = Path(r"C:\Users\sachi\OneDrive\Desktop\EDA_DS_Project")
+BASE_DIR = Path(__file__).resolve().parent
 
 # ==========================================
 # CSS
